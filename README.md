@@ -19,6 +19,7 @@
 <p align="center">
   <a href="https://community.obsidian.md/plugins/inline-comments"><b>Install in Obsidian</b></a> ·
   <a href="https://agent-comments.yytyyf.com/en/">Website</a> ·
+  <a href="https://discord.gg/4wBFNwx2H7">Discord support</a> ·
   <a href="#中文">中文说明 ↓</a>
 </p>
 
