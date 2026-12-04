@@ -1283,6 +1283,8 @@ class ILCSettingTab extends PluginSettingTab {
     guide.appendText(t('第一次用？先看看 '));
     guide.createEl('a', { text: t('使用说明'), href: getLocale() === 'en' ? 'https://agent-comments.yytyyf.com/en/' : 'https://agent-comments.yytyyf.com/' });
     guide.appendText(t('：怎么加评论、怎么 @ 一个 AI 会话让它回复。'));
+    guide.appendText(' · ');
+    guide.createEl('a', { text: 'Discord', href: 'https://discord.gg/4wBFNwx2H7' });
 
     // ── Author ──
     new Setting(containerEl)
