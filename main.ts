@@ -1285,6 +1285,8 @@ class ILCSettingTab extends PluginSettingTab {
     guide.appendText(t('：怎么加评论、怎么 @ 一个 AI 会话让它回复。'));
     guide.appendText(' · ');
     guide.createEl('a', { text: 'Discord', href: 'https://discord.gg/4wBFNwx2H7' });
+    guide.appendText(' · ');
+    guide.createEl('a', { text: 'Telegram', href: 'https://t.me/+Fx8bdMEARrQ0YmRl' });
 
     // ── Author ──
     new Setting(containerEl)
